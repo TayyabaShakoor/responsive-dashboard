@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://responsive-dashboard.vercel.app/sitemap.xml
