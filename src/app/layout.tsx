@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Responsive Dashboard",
-  description: "Mobile-first dashboard",
+  title: "Responsive Dashboard | Full Stack Squad",
+  description: "A modern responsive dashboard built with Next.js and Tailwind CSS",
 };
 
 export default function RootLayout({
@@ -13,9 +13,6 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
-      <head>
-        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-      </head>
       <body>{children}</body>
     </html>
   );
